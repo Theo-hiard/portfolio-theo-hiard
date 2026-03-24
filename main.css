@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  background-color: #1F2937;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter';
+}
+
+/************* Photo *************/
+.img{
+  background-image: url(./media/theo-hiard.png);
+  background-size: cover;
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  box-shadow: 
+    0 0 0 3px rgba(255, 255, 255, 0.164),
+    0 10px 30px rgba(0,0,0,0.5);
+  
+}
+
+/************* Text *************/
+h2{
+  font-size: 2.3em;
+  font-family: 'Poppins';
+  color: azure;
+  margin: 0;
+  font-weight: 600;
+}
+p{
+  color:azure;
+  font-size: 1.1em;
+  margin-top: 30px;
+}
+.name{
+  font-size: 3em;
+  color: azure;
+  font-family: 'Poppins';
+  margin-bottom: 0;
+  letter-spacing: -1px;
+}
+
+/************* Button *************/
+.domain {
+  display: flex;
+  justify-content: center;
+}
+.domain-btn a{
+  width: 300px;
+  height: 150px;
+  color: azure;
+  text-decoration: none;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  font-size: 2em;
+  font-weight: 700;
+}
+.domain-btn {
+  width: 300px;
+  height: 150px;
+  margin: 20px;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  transition: transform 0.2s ease-in-out;
+}
+.domain-btn:hover{
+  cursor: pointer;
+  transform: scale(1.04);
+}
+.domain .web{
+  background: linear-gradient(225deg, #3B82F6, #8B5CF6);
+}
+.domain .cao{
+  background: linear-gradient(160deg, #F97316, #374151);
+}
+
